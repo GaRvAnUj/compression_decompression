@@ -23,10 +23,10 @@ wheels/
 .installed.cfg
 *.egg
 
-# Project-specific
-uploads/
-decompressed/
-*.huff
+// Project-specific folders commented out - tracking them in git
+// uploads/
+// decompressed/
+// *.huff
 
 # IDE
 .vscode/
